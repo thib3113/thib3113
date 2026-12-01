@@ -28,11 +28,11 @@ I'm a backend developper
 
 <!--START_SECTION:activity-->
 
-1. 💪 Opened PR [#403](https://github.com/toniebox-reverse-engineering/tonies-json/pull/403) in [toniebox-reverse-engineering/tonies-json](https://github.com/toniebox-reverse-engineering/tonies-json)
-2. 💪 Opened PR [#150](https://github.com/spailybot/moleculer-auto-openapi/pull/150) in [spailybot/moleculer-auto-openapi](https://github.com/spailybot/moleculer-auto-openapi)
-3. 🎉 Merged PR [#149](https://github.com/spailybot/moleculer-auto-openapi/pull/149) in [spailybot/moleculer-auto-openapi](https://github.com/spailybot/moleculer-auto-openapi)
-4. 💪 Opened PR [#149](https://github.com/spailybot/moleculer-auto-openapi/pull/149) in [spailybot/moleculer-auto-openapi](https://github.com/spailybot/moleculer-auto-openapi)
-5. 🎉 Merged PR [#148](https://github.com/spailybot/moleculer-auto-openapi/pull/148) in [spailybot/moleculer-auto-openapi](https://github.com/spailybot/moleculer-auto-openapi)
+1. 🗣 Commented on [#83](https://github.com/Sandbox-Vibes/teddybox/issues/83#issuecomment-7325909585) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
+2. 💪 Opened PR [#403](https://github.com/toniebox-reverse-engineering/tonies-json/pull/403) in [toniebox-reverse-engineering/tonies-json](https://github.com/toniebox-reverse-engineering/tonies-json)
+3. 💪 Opened PR [#150](https://github.com/spailybot/moleculer-auto-openapi/pull/150) in [spailybot/moleculer-auto-openapi](https://github.com/spailybot/moleculer-auto-openapi)
+4. 🎉 Merged PR [#149](https://github.com/spailybot/moleculer-auto-openapi/pull/149) in [spailybot/moleculer-auto-openapi](https://github.com/spailybot/moleculer-auto-openapi)
+5. 💪 Opened PR [#149](https://github.com/spailybot/moleculer-auto-openapi/pull/149) in [spailybot/moleculer-auto-openapi](https://github.com/spailybot/moleculer-auto-openapi)
  <!--END_SECTION:activity-->
 
 </details>
