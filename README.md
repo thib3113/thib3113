@@ -28,11 +28,11 @@ I'm a backend developper
 
 <!--START_SECTION:activity-->
 
-1. ❗ Opened issue [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
-2. 🎉 Merged PR [#416](https://github.com/toniebox-reverse-engineering/tonies-json/pull/416) in [toniebox-reverse-engineering/tonies-json](https://github.com/toniebox-reverse-engineering/tonies-json)
-3. 💪 Opened PR [#416](https://github.com/toniebox-reverse-engineering/tonies-json/pull/416) in [toniebox-reverse-engineering/tonies-json](https://github.com/toniebox-reverse-engineering/tonies-json)
-4. 🎉 Merged PR [#403](https://github.com/toniebox-reverse-engineering/tonies-json/pull/403) in [toniebox-reverse-engineering/tonies-json](https://github.com/toniebox-reverse-engineering/tonies-json)
-5. 🗣 Commented on [#83](https://github.com/Sandbox-Vibes/teddybox/issues/83#issuecomment-7325909585) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
+1. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-7925453586) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
+2. ❗ Opened issue [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
+3. 🎉 Merged PR [#416](https://github.com/toniebox-reverse-engineering/tonies-json/pull/416) in [toniebox-reverse-engineering/tonies-json](https://github.com/toniebox-reverse-engineering/tonies-json)
+4. 💪 Opened PR [#416](https://github.com/toniebox-reverse-engineering/tonies-json/pull/416) in [toniebox-reverse-engineering/tonies-json](https://github.com/toniebox-reverse-engineering/tonies-json)
+5. 🎉 Merged PR [#403](https://github.com/toniebox-reverse-engineering/tonies-json/pull/403) in [toniebox-reverse-engineering/tonies-json](https://github.com/toniebox-reverse-engineering/tonies-json)
  <!--END_SECTION:activity-->
 
 </details>
