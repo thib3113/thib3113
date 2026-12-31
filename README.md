@@ -28,11 +28,11 @@ I'm a backend developper
 
 <!--START_SECTION:activity-->
 
-1. 🗣 Commented on [#80](https://github.com/Sandbox-Vibes/teddybox/issues/80#issuecomment-8239824737) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
-2. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8239717193) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
-3. 💪 Opened PR [#419](https://github.com/toniebox-reverse-engineering/tonies-json/pull/419) in [toniebox-reverse-engineering/tonies-json](https://github.com/toniebox-reverse-engineering/tonies-json)
-4. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8038419499) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
-5. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-7925453586) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
+1. ❗ Opened issue [#1](https://github.com/robinpirchner/edilkamin-esphome/issues/1) in [robinpirchner/edilkamin-esphome](https://github.com/robinpirchner/edilkamin-esphome)
+2. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8251352605) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
+3. 🗣 Commented on [#80](https://github.com/Sandbox-Vibes/teddybox/issues/80#issuecomment-8251161185) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
+4. 🗣 Commented on [#80](https://github.com/Sandbox-Vibes/teddybox/issues/80#issuecomment-8239824737) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
+5. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8239717193) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
  <!--END_SECTION:activity-->
 
 </details>
