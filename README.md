@@ -28,11 +28,11 @@ I'm a backend developper
 
 <!--START_SECTION:activity-->
 
-1. 🗣 Commented on [#126](https://github.com/thib3113/node-crowdsec/issues/126#issuecomment-8257503008) in [thib3113/node-crowdsec](https://github.com/thib3113/node-crowdsec)
-2. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8257262346) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
-3. ❗ Opened issue [#1](https://github.com/robinpirchner/edilkamin-esphome/issues/1) in [robinpirchner/edilkamin-esphome](https://github.com/robinpirchner/edilkamin-esphome)
-4. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8251352605) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
-5. 🗣 Commented on [#80](https://github.com/Sandbox-Vibes/teddybox/issues/80#issuecomment-8251161185) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
+1. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8258859349) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
+2. 🗣 Commented on [#126](https://github.com/thib3113/node-crowdsec/issues/126#issuecomment-8257503008) in [thib3113/node-crowdsec](https://github.com/thib3113/node-crowdsec)
+3. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8257262346) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
+4. ❗ Opened issue [#1](https://github.com/robinpirchner/edilkamin-esphome/issues/1) in [robinpirchner/edilkamin-esphome](https://github.com/robinpirchner/edilkamin-esphome)
+5. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8251352605) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
  <!--END_SECTION:activity-->
 
 </details>
