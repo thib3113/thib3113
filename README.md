@@ -28,11 +28,11 @@ I'm a backend developper
 
 <!--START_SECTION:activity-->
 
-1. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8284806531) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
-2. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8258859349) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
-3. 🗣 Commented on [#126](https://github.com/thib3113/node-crowdsec/issues/126#issuecomment-8257503008) in [thib3113/node-crowdsec](https://github.com/thib3113/node-crowdsec)
-4. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8257262346) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
-5. ❗ Opened issue [#1](https://github.com/robinpirchner/edilkamin-esphome/issues/1) in [robinpirchner/edilkamin-esphome](https://github.com/robinpirchner/edilkamin-esphome)
+1. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8292154695) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
+2. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8284806531) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
+3. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8258859349) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
+4. 🗣 Commented on [#126](https://github.com/thib3113/node-crowdsec/issues/126#issuecomment-8257503008) in [thib3113/node-crowdsec](https://github.com/thib3113/node-crowdsec)
+5. 🗣 Commented on [#172](https://github.com/Sandbox-Vibes/teddybox/issues/172#issuecomment-8257262346) in [Sandbox-Vibes/teddybox](https://github.com/Sandbox-Vibes/teddybox)
  <!--END_SECTION:activity-->
 
 </details>
